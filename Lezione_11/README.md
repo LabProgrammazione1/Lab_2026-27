@@ -1,4 +1,4 @@
-# Laboratorio 11 - Mappe, Bufio, Files
+# Laboratorio 11 - Mappe, Bufio
 
 ## 1 (Bufio) Lettura testo da stdin su più righe
 
